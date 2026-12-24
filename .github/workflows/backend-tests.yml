@@ -4,6 +4,7 @@ name: Backend Tests
 # (downloaded from the GitHub release -- they are gitignored, so a bare checkout has none).
 # A skipped test fails the build: a green check must mean the tests actually ran.
 on:
+  workflow_dispatch: # lets the tests be re-run by hand from the Actions tab
   push:
     branches: ["**"]
     paths:
